@@ -1,0 +1,7 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42   # necesario para la autenticación por defecto de MySQL 8 (caching_sha2_password)
+pytest>=8.0
